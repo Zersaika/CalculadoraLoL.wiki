@@ -18,8 +18,6 @@ Contenidos:
 
 [Multiplicación](https://github.com/Zersaika/CalculadoraLoL/wiki/Multiplicaci%C3%B3n)
 
-[División](https://github.com/Zersaika/CalculadoraLoL/wiki/Divisi%C3%B3n)
-
 [Raíz cuadrada](https://github.com/Zersaika/CalculadoraLoL/wiki/Ra%C3%ADz-cuadrada)
 
 [Raíz cúbica](https://github.com/Zersaika/CalculadoraLoL/wiki/Ra%C3%ADz-c%C3%BAbica)
