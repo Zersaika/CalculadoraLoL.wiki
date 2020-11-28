@@ -7,3 +7,23 @@ Para hacer la raíz cúbica en la calculadora tiene que seguir los siguientes pa
 
 ![](https://github.com/Zersaika/CalculadoraLoL/blob/master/Calculadoraraizc.png)
 ![](https://github.com/Zersaika/CalculadoraLoL/blob/master/Contrase%C3%B1a.PNG)
+
+Contenidos:
+
+[Home](https://github.com/Zersaika/CalculadoraLoL/wiki)
+
+[Requisitos del sistema](https://github.com/Zersaika/CalculadoraLoL/wiki/Requisitos-del-Sistema)
+
+[Suma](https://github.com/Zersaika/CalculadoraLoL/wiki/Suma)
+
+[Resta](https://github.com/Zersaika/CalculadoraLoL/wiki/Resta)
+
+[Multiplicación](https://github.com/Zersaika/CalculadoraLoL/wiki/Multiplicaci%C3%B3n)
+
+[División](https://github.com/Zersaika/CalculadoraLoL/wiki/Divisi%C3%B3n)
+
+[Raíz cuadrada](https://github.com/Zersaika/CalculadoraLoL/wiki/Ra%C3%ADz-cuadrada)
+
+[Reset](https://github.com/Zersaika/CalculadoraLoL/wiki/Reset)
+
+[Sonidos](https://github.com/Zersaika/CalculadoraLoL/wiki/Sonidos)
