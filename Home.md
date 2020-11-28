@@ -3,4 +3,6 @@
 ![](https://github.com/Zersaika/CalculadoraLoL/blob/master/Calculadora.PNG)
 
 Contenidos:
-![](https://github.com/Zersaika/CalculadoraLoL/wiki/Suma)
+[Suma](https://github.com/Zersaika/CalculadoraLoL/wiki/Suma)
+
+[Resta](https://github.com/Zersaika/CalculadoraLoL/wiki/Resta)
