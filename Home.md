@@ -4,8 +4,6 @@
 
 Contenidos:
 
-[Home](https://github.com/Zersaika/CalculadoraLoL/wiki)
-
 [Requisitos del sistema](https://github.com/Zersaika/CalculadoraLoL/wiki/Requisitos-del-Sistema)
 
 [Suma](https://github.com/Zersaika/CalculadoraLoL/wiki/Suma)
